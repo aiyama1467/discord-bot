@@ -26,13 +26,13 @@
 	},
 	"dependencies": {
 		"discord.js": "^14.28.1",
-		"dotenv": "^17.4.2"
+		"dotenv": "^18.0.10"
 	},
 	"devDependencies": {
 		"@biomejs/biome": "^2.6.10",
-		"@types/node": "^25.6.0",
+		"@types/node": "^26.6.12",
 		"lefthook": "^2.3.2",
 		"tsx": "^4.23.15",
-		"typescript": "^6.0.3"
+		"typescript": "^7.0.2"
 	}
 }
