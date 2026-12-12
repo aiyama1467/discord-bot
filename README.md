@@ -14,7 +14,7 @@ TypeScript 製の Discord ボット。ダイスロール・チーム分け・ス
 
 ## 必要なもの
 
-- Node.js 20+
+- Node.js 24（`package.json` の `engines` で固定。Railway の Nixpacks もこれを参照する）
 - pnpm
 - Discord ボットトークン（[Discord Developer Portal](https://discord.com/developers/applications)）
 
